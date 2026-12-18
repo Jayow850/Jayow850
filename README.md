@@ -1,36 +1,69 @@
-# Hi, I'm Abdijabar
+<h1 align="center">Hi, I'm Abdijabar 👋</h1>
+<p align="center"><b>Final-year Computer Science student · I make language models run on cheap hardware</b></p>
 
-I'm a final-year computer science student at Shenyang University of Technology in China. I'm from Nairobi, Kenya.
+<p align="center">
+  <a href="https://www.linkedin.com/in/abdijabar-mohamed-abdullahi-ab30a028a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <img src="https://img.shields.io/badge/Nairobi%20%C2%B7%20Shenyang-111111?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Nairobi and Shenyang">
+  <img src="https://img.shields.io/badge/Open%20to-internships-2EA44F?style=for-the-badge" alt="Open to internships">
+</p>
 
-Most of my work asks one question: how much useful AI can you get out of ordinary hardware? I study model compression and reinforcement learning, and I build full-stack apps when an idea needs a real product around it.
+## 🧑‍💻 About me
 
-## What I'm working on
+- From Nairobi, Kenya. Studying Computer Science (taught in English) at Shenyang University of Technology, China. Graduating June 2027.
+- Most of my work asks one question: how much useful AI can you get out of an ordinary laptop?
+- I also build full-stack products for real clients, and I run my own e-commerce business, MaxMart.
 
-**LLM quantization on a budget** (graduation project, in progress)  
-I'm compressing the same open models with LLM.int8(), NF4, GPTQ, AWQ and GGUF, then measuring what each method costs in accuracy, memory and speed. Half the tests run on a free Colab T4 and half on my own laptop: 8 GB of RAM and no graphics card. Code and results will go up here when they're ready, including the methods that failed.
+## 🔬 Working on now
+
+**LLM quantization on a budget** (graduation project)  
+Same open models, five ways to shrink them: LLM.int8(), NF4, GPTQ, AWQ and GGUF. I measure what each one costs in accuracy, memory and speed on a free Colab T4 and on my 8 GB laptop with no GPU. Results go here when they're ready, including what failed.
 
 **Underground** (early build)  
-An offline reading partner for difficult books. It answers your reading notes with passages from the text, keeps a record of what you've argued, and runs on a laptop with no internet connection.
+An offline reading partner for hard books. It answers your notes with quotes from the text, remembers what you argued, and runs with no internet.
 
-## Projects
+## 🧠 Focus areas
+
+- Model compression and evaluation
+- Reinforcement learning
+- Full-stack apps that people actually use
+
+## 🚀 Projects
 
 | Project | What it does | Built with |
 |---|---|---|
-| [highway-overtaking-dqn](https://github.com/Jayow850/highway-overtaking-dqn) | A Deep Q-Network agent that learns to change lanes and overtake in highway-env. It crashed in 8% of test episodes, against 48 to 50% for rule-based drivers. | Python, PyTorch, Stable-Baselines3, Gymnasium |
-| [pandemic-resilience-system](https://github.com/Jayow850/pandemic-resilience-system) | A platform for rationing supplies and managing vaccinations during a pandemic, with JWT login, role-based access and AES-256-GCM encryption for personal data. | Spring Boot 3, React 18, SQL Server, MongoDB, Docker |
-| [glyph-app](https://github.com/Jayow850/glyph-app) | Software for chess clubs: Swiss pairings, Elo ratings, tiebreaks, live chat, and printable pairing sheets and wallcharts. | Next.js, TypeScript, Prisma, PostgreSQL, Redis, Socket.io |
-| [la-fatxa](https://github.com/Jayow850/la-fatxa) | An online store for a handbag brand. Customers order through WhatsApp, and the owner manages stock from a private dashboard. | Next.js, Supabase, Tailwind |
+| [highway-overtaking-dqn](https://github.com/Jayow850/highway-overtaking-dqn) | A DQN agent that learns to change lanes and overtake. It crashed in 8% of test episodes, against 48 to 50% for rule-based drivers. | Python, PyTorch, Stable-Baselines3 |
+| [pandemic-resilience-system](https://github.com/Jayow850/pandemic-resilience-system) | Supply rationing and vaccination platform with JWT login, role-based access and AES-256-GCM encryption. | Spring Boot 3, React 18, SQL Server, MongoDB, Docker |
+| [glyph-app](https://github.com/Jayow850/glyph-app) | Software for chess clubs: Swiss pairings, ratings, ladders, live chat and printable wallcharts. | Next.js, TypeScript, Prisma, PostgreSQL, Redis |
+| [la-fatxa](https://github.com/Jayow850/la-fatxa) · [live site](https://la-fatxa.vercel.app) | Online store for a Nairobi handbag brand. Orders go through WhatsApp; the owner manages stock from a private dashboard. | Next.js, Supabase, Tailwind |
 
-## Tools I use
+## 🛠 Tech stack
 
-- **AI and data:** Python, PyTorch, Hugging Face, NumPy, Pandas, Matplotlib
-- **Web:** TypeScript, React, Next.js, Node.js, Tailwind, Java, Spring Boot
-- **Data and infrastructure:** PostgreSQL, SQL Server, MongoDB, Redis, Docker, Git
+<p>
+  <img src="https://skillicons.dev/icons?i=python,pytorch,ts,js,java,react,nextjs,nodejs,spring,tailwind,postgres,mongodb,redis,docker,git,linux&perline=8" alt="Tech stack icons">
+</p>
 
-## Outside of code
+**AI and data:** Python, PyTorch, Hugging Face, NumPy, Pandas, Matplotlib  
+**Web:** TypeScript, React, Next.js, Node.js, Java, Spring Boot, Tailwind  
+**Data and infra:** PostgreSQL, SQL Server, MongoDB, Redis, Supabase, Docker, Git, Linux
+
+## ⚙️ How I work
+
+- If I can't measure it, I don't claim it.
+- I write down what failed, not only what worked.
+- A cheap laptop is the real test, not a big GPU.
+- I build for real users, then fix what they run into.
+
+## 📊 GitHub stats
+
+<p>
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Jayow850&show_icons=true&hide_border=true&theme=github_dark" alt="GitHub stats">
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jayow850&layout=compact&hide_border=true&theme=github_dark" alt="Top languages">
+</p>
+
+## ♟️ Outside of code
 
 I read philosophy and Dostoevsky, and I play a lot of chess.
 
-## Contact
+---
 
-The easiest way to reach me is on [LinkedIn](https://www.linkedin.com/in/abdijabar-mohamed-abdullahi-ab30a028a/).
+<p align="center">The easiest way to reach me is <a href="https://www.linkedin.com/in/abdijabar-mohamed-abdullahi-ab30a028a/">LinkedIn</a>.</p>
